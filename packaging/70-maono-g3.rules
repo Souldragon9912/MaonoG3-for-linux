@@ -1,0 +1,2 @@
+# Maono G3 Audio Mixer USB HID permissions (VID 352f / PID 0010)
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="352f", ATTRS{idProduct}=="0010", MODE="0660", GROUP="plugdev", TAG+="uaccess"
