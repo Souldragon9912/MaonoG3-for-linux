@@ -22,7 +22,7 @@ from typing import Dict, List, Optional, Tuple
 # Repository configuration — set DEFAULT_GITHUB_OWNER once your repo is live
 # so new users can download solely manager.py and install/update from GitHub.
 # ---------------------------------------------------------------------------
-DEFAULT_GITHUB_OWNER = "Souldragon912"
+DEFAULT_GITHUB_OWNER = "Souldragon9912"
 DEFAULT_GITHUB_REPO = "MaonoG3-for-linux"
 GITHUB_API_VERSION = "2026-03-10"
 
